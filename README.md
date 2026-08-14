@@ -1,15 +1,7 @@
 # sandbox
 
-Personal playground for experiments and small scripts.
+A place to experiment with Ruby and API design ideas.
 
-## Contents
+## Status
 
-- `notes/` — random ideas and snippets
-
-## Usage
-
-Nothing serious here. Just for tinkering.
-
-## License
-
-MIT
+Early experiments, not production-ready.
